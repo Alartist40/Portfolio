@@ -355,41 +355,31 @@ function renderHtml(lang) {
     </div>
 
     <div class="content-wrap">
-      <div style="margin-bottom: 6px;">
-        <div class="section-eyebrow">${isJp ? '主要開発システム 04〜09' : 'FLAGSHIP SYSTEMS 04 — 09'}</div>
-        <p style="font-size: 7.8pt; color: #55524C; margin: 0;">
-          ${isJp ? '自律型ロボティクス、オフライン知識基盤、トークン最適化スキル群（Myelin）、3D X-Rayビジョンシステム' : 'Autonomous robotics, offline knowledge vaults, pure-Rust agent skill suite (Myelin), and air-gapped 3D X-Ray vision.'}
+      <div style="margin-bottom: 5px;">
+        <div class="section-eyebrow">${isJp ? '主要開発システム 04〜10' : 'FLAGSHIP SYSTEMS 04 — 10'}</div>
+        <p style="font-size: 7.4pt; color: #55524C; margin: 0;">
+          ${isJp ? '自律ロボティクス、オフライン知識基盤、Myelinスキル群、3D X-Rayビジョン、Nephron実験的AI OS' : 'Autonomous robotics, offline knowledge vaults, Myelin skill suite, 3D X-Ray vision, and Nephron experimental AI GUI.'}
         </p>
       </div>
 
-      <div class="grid-2" style="gap: 6px;">
+      <div class="grid-2" style="gap: 5px;">
         ${pGroup2.map(p => {
           const d = projectDetails[p.slug]?.[lang]
           return `
-            <div class="card" style="padding: 6px 9px; margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
+            <div class="card" style="padding: 5px 8px; margin-bottom: 0; display: flex; flex-direction: column; justify-content: space-between;">
               <div>
                 <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1px;">
-                  <span class="mono accent" style="font-size: 6.8pt; font-weight: 600;">${escapeHtml(p.num)}</span>
-                  <span style="font-size: 6.4pt; color: #7A756C;" class="mono">${escapeHtml(d?.githubUrl ? d.githubUrl.replace('https://github.com/', '') : '')}</span>
+                  <span class="mono accent" style="font-size: 6.4pt; font-weight: 600;">${escapeHtml(p.num)}</span>
+                  <span style="font-size: 6.0pt; color: #7A756C;" class="mono">${escapeHtml(d?.githubUrl ? d.githubUrl.replace('https://github.com/', '') : '')}</span>
                 </div>
-                <h3 style="font-size: 11.5pt; line-height: 1.12; margin-bottom: 2px;">${escapeHtml(p.title)}</h3>
-                <p style="font-size: 7.2pt; color: #383530; line-height: 1.26; margin: 0 0 4px 0;">
+                <h3 style="font-size: 10.5pt; line-height: 1.1; margin-bottom: 1.5px;">${escapeHtml(p.title)}</h3>
+                <p style="font-size: 6.7pt; color: #383530; line-height: 1.22; margin: 0 0 3px 0;">
                   ${escapeHtml(p.description)}
                 </p>
-
-                ${d && d.architecture && d.architecture.length > 0 ? `
-                  <div style="background: #F9F8F5; border: 1px solid #E3DFD5; border-radius: 4px; padding: 3.5px 7px; margin-bottom: 4px;">
-                    <ul class="bullet-list" style="margin: 0;">
-                      ${d.architecture.slice(0, 1).map(arch => `
-                        <li style="font-size: 6.9pt; line-height: 1.24; margin-bottom: 1px;">${escapeHtml(arch)}</li>
-                      `).join('')}
-                    </ul>
-                  </div>
-                ` : ''}
               </div>
 
               <div>
-                ${p.tags.map(t => `<span class="pill" style="font-size: 6.3pt; padding: 1px 5px;">${escapeHtml(t)}</span>`).join('')}
+                ${p.tags.slice(0, 4).map(t => `<span class="pill" style="font-size: 6.0pt; padding: 0.5px 4.5px;">${escapeHtml(t)}</span>`).join('')}
               </div>
             </div>
           `

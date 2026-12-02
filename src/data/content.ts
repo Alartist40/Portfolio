@@ -49,8 +49,8 @@ export const content = {
           title: 'Cynapse',
           slug: 'cynapse',
           description:
-            'High-performance, offline-first AI agent platform engineered in 100% pure Rust. Verified on Orange Pi 6 Plus (ARMv9.2 big.LITTLE + Vulkan GPU offload at 6.5 tok/s), featuring CPU LoRA fine-tuning & GGUF quantization (/soup), 4-tier Dendrite FTS5 graph memory, RTK output filtering, /sdd & /eval harnesses, and 301 verified tests.',
-          tags: ['Rust', 'AI Agent', 'CPU Fine-Tuning', 'Orange Pi 6+', 'Offline-First'],
+            'Massively debloated 100% Pure Rust + Leafcutter C offline AI agent harness (zero Python/Node/TS). Features a RAM-aware 3-tier engine (Strata --cpu-moe split, q8_0 KV, Ecliptic-1B->2B speculative decoding, auto-disk KV >8K), Songe-style Hindsight & Dreaming self-learning (Quick/Deep Dream + --undo), pure-Rust <250MB F16 GGUF trainer (620 SFT + 140 DPO), and Orange Pi 6 Plus verification at 6.5 tok/s.',
+          tags: ['Pure Rust', 'Self-Learning AI', 'F16 GGUF Trainer', 'Dendrite Dream', 'Orange Pi 6+'],
         },
         {
           num: 'PROJECT 02',
@@ -89,8 +89,8 @@ export const content = {
           title: 'Mazzaroth',
           slug: 'mazzaroth',
           description:
-            'Pure Rust offline digital knowledge vault and research engine for SBCs. Features specialized tiny role-based agents (crew facts, pinned docs, checklist & auto-compact history), an overhauled Natural Earth hexagon world data-map (empires, religions, survival & historical plagues), Japanese trigram FTS5, and a 1,105-node 3D graph.',
-          tags: ['Rust', 'Multi-Agent', 'Hexagon Geo-Map', 'BM25 Search', 'SBC'],
+            'Debloated pure-Rust offline sovereign knowledge vault for SBCs with a -48% compacted SQLite DB (11,600+ nodes in 3D Galaxy & GLSL Neural Cortex), Ecliptic-2B/1B local LLM integration, Natural Earth hexagon world map + PMTiles, Celestial Astrometry Dome, and a new local learning system (WIP SourceBook-Lite: [SRC] citation ledger, 2-voice pocket-tts podcasts & SM-2).',
+          tags: ['Pure Rust', 'Local Learning (WIP)', '11.6K-Node Vault', 'Ecliptic LLM', 'SBC'],
         },
         {
           num: 'PROJECT 07',
@@ -115,6 +115,14 @@ export const content = {
           description:
             '100% offline air-gapped 3D anatomical & diagnostic vision platform with vendored WASM, Three.js, and MediaPipe neural models. Features an immersive live X-Ray Mirror mode, multi-planar depth slicer, thermal stress shader, facial rPPG heart rate vitals, and 3D spatial audio sonification.',
           tags: ['3D Vision', 'X-Ray Mode', 'MediaPipe', 'Three.js', 'Air-Gapped'],
+        },
+        {
+          num: 'PROJECT 10',
+          title: 'Nephron (Experimental)',
+          slug: 'nephron',
+          description:
+            'Experimental local-first Rust GUI AI workspace for ARM64 SBCs and desktops (17/17 tests passing, zero clippy warnings). Combines a 1,500-star 3D MindCorpus Brain, growing Cynapse/Ollama agent, floating animated Desktop Pets, desktop-wide CUA Swarm Cursors, Perplexica web search, native whisper.cpp + pocket-tts voice, and pure-Rust parametric CAD.',
+          tags: ['Rust GUI', 'CUA Swarm', 'Desktop Pets', '3D Brain', 'Experimental'],
         },
       ],
     },
@@ -292,7 +300,7 @@ export const content = {
     work: {
       label: '主要プロジェクト',
       heading: '構想から高性能システムへ',
-      subtext: '妥協のない設計と高い技術力で構築された7つのフラッグシップ作品',
+      subtext: '妥協のない設計と高い技術力で構築された10のフラッグシップ作品',
       viewDetails: '詳細を見る →',
       projects: [
         {
@@ -300,8 +308,8 @@ export const content = {
           title: 'Cynapse',
           slug: 'cynapse',
           description:
-            '100%純粋なRustで開発された高性能・完全オフライン対応の自律型AIエージェント基盤。Orange Pi 6 Plus（ARMv9.2 big.LITTLE固定＋Vulkan GPUオフロードで6.5 tok/s）での実機検証済み。CPU単体でのLoRAファインチューニング＆GGUF量子化（/soup）、4層Dendrite FTS5グラフメモリ、RTK出力圧縮、/sdd・/eval・myelinスキル群、301件のテスト合格を実現。',
-          tags: ['Rust', 'AIエージェント', 'CPUファインチューニング', 'Orange Pi 6+', '完全オフライン'],
+            'Python/Node/TS依存を完全排除した100%純粋Rust＋Leafcutter C製オフラインAIエージェント基盤。RAM自動最適化3層エンジン（Strata --cpu-moe分割・q8_0 KV・Ecliptic 1B→2B投機デコード・8K超ディスクKV）、Songe型Hindsight＆Dreaming自己学習（Quick/Deep Dream＋--undo）、250MB未満で動作する純粋Rust F16 GGUF学習器（620 SFT＋140 DPO）、Orange Pi 6 Plus実機6.5 tok/sを実現。',
+          tags: ['純粋Rust', '自己学習AI', 'F16 GGUF学習器', 'Dendrite Dream', 'Orange Pi 6+'],
         },
         {
           num: 'プロジェクト 02',
@@ -340,8 +348,8 @@ export const content = {
           title: 'Mazzaroth',
           slug: 'mazzaroth',
           description:
-            'SBC向けに純粋Rustで開発された完全オフライン知識金庫＆研究エンジン。役割別マイクロエージェント群（自動履歴圧縮・ノート保存・クルー知識・チェックリスト）、刷新されたNatural Earth六角形世界データマップ（帝国・宗教・サバイバル・歴史的疫病レイヤー）、日本語トライグラムFTS5、1,105ノード3Dグラフを搭載。',
-          tags: ['Rust', 'マルチエージェント', '六角形地理マップ', 'BM25検索', 'SBC'],
+            '軽量化＆SQLite DB 48%圧縮を達成したSBC向け純粋Rust完全オフライン知識金庫（11,600超ノードの3D銀河＆GLSL神経皮質）。Ecliptic-2B/1BローカルLLM統合、Natural Earth六角形世界マップ＋PMTiles、リアルタイム天体ドームに加え、開発中のローカル学習システム（SourceBook-Lite：[SRC]出典台帳・2話者pocket-ttsポッドキャスト・SM-2）を搭載。',
+          tags: ['純粋Rust', 'ローカル学習(開発中)', '11.6Kノード金庫', 'Ecliptic LLM', 'SBC'],
         },
         {
           num: 'プロジェクト 07',
@@ -366,6 +374,14 @@ export const content = {
           description:
             'WASM・Three.js・MediaPipeモデルを完全ローカル内蔵した100%オフライン・エアギャップ対応3D解剖学・診断ビジョンプラットフォーム。没入型X-Rayミラーモード、多断面デプススライサー、サーマルストレスシェーダー、顔面rPPG心拍計測、3D空間音響ソニフィケーションを搭載。',
           tags: ['3Dビジョン', 'X-Rayモード', 'MediaPipe', 'Three.js', 'エアギャップ'],
+        },
+        {
+          num: 'プロジェクト 10',
+          title: 'Nephron（実験的プロジェクト）',
+          slug: 'nephron',
+          description:
+            'ARM64 SBC＆デスクトップ向け実験的ローカルファーストRust GUI AIワークスペース（17/17テスト合格・Clippy警告ゼロ）。1,500星の3D MindCorpusブレイン、成長するCynapse/Ollamaエージェント、常駐アニメデスクトップペット、CUAスウォームカーソル、Perplexicaウェブ検索、whisper.cpp＋pocket-tts音声、純粋RustパラメトリックCADを統合。',
+          tags: ['Rust GUI', 'CUAスウォーム', 'デスクトップペット', '3Dブレイン', '実験的ケーススタディ'],
         },
       ],
     },
@@ -536,8 +552,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'GBNF Grammar Engine & Autonomous Tooling: Strict grammar-constrained JSON output parsing for deterministic tool calling and multi-step autonomous agent loops',
         'Persona & SOUL Configuration Engine: Dynamic personality injection supporting IDENTITY, SOUL.md, and custom persona prompts for bespoke interaction styles',
         'Self-Healing Doctor Subsystem: Built-in hardware diagnostics (cynapse doctor --fix) verifying SIMD availability, database integrity, and storage health across 13 core subsystems',
-        'Orange Pi 6 Plus & CPU Training/Quantization: Verified on ARMv9.2 big.LITTLE (6.5 tok/s via Cortex-A720 pinning, multi-row sdot kernels, and Vulkan /dev/dri GPU offload), with CPU-only Rank-16/32 LoRA fine-tuning (/soup) and native GGUF quantization',
-        'Expanded Agent Skill Suite: Integrated RTK output compression filter, /sdd Spec-Driven Development, sequential /eval, expert_stream, CyberRescue AI (/security), and myelin/rea/pstack skills',
+        'Orange Pi 6 Plus & Pure-Rust F16 GGUF Trainer (<250 MB RAM): Purged Python/Node/TS bloat into 100% Pure Rust + Leafcutter C; verified on ARMv9.2 big.LITTLE (6.5 tok/s via Cortex-A720 pinning, multi-row sdot kernels, Vulkan /dev/dri offload) with 3-subspace Gram-Schmidt F16 training (620 SFT + 140 DPO) and native Q4_K_M quantization (Ecliptic-1B/2B)',
+        'Enhanced 3-Tier RAM-Aware Engine & Songe Dreaming: Strata-style --cpu-moe GPU/CPU split, q8_0 KV cache, Ecliptic-1B->2B speculative draft & ngram-simple prompt lookup, auto-disk KV (>8K), plus pure-Rust Hindsight correction extractor (#hindsight with secret redaction), Quick Dream persona rules, gated Deep Dream F16 surgery, and --undo',
         'Comprehensive Test Suite: 301 verified pure-Rust unit and integration tests passing with 0 failures',
       ],
       stack: [
@@ -573,7 +589,7 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'Zero cloud dependency — 100% private and telemetry-free',
         'MIT Open Source License',
       ],
-      githubUrl: 'https://github.com/Alartist40/cynapse.git',
+      githubUrl: 'https://github.com/Alartist40/cynapse-harness.git',
     },
     jp: {
       architecture: [
@@ -584,8 +600,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'GBNF文法制約エンジン ＆ 自律型ツール実行: 厳密なGBNF文法パーサーによりJSONを確定的に解析し、多段階の自律ツール呼び出しループを実行',
         'ペルソナ ＆ SOUL設定エンジン: IDENTITY、SOUL.md、カスタムペルソナファイルを動的に注入し、ユーザーの好みに合わせた対話スタイルを実現',
         '自己修復型Doctorサブシステム: ハードウェア診断（cynapse doctor --fix）によりSIMD命令、DB整合性、ストレージヘルスを13のサブシステムにわたって自動検証・修復',
-        'Orange Pi 6 Plus 実機検証 ＆ CPU学習・量子化: ARMv9.2 big.LITTLEコア固定・sdotカーネル・Vulkan GPUオフロードにより6.5 tok/sを達成。GPU不要のCPU単体LoRAファインチューニング（/soup）＆GGUF量子化を実装',
-        '拡張スキル＆ハーネス群: RTK出力圧縮フィルタ、/sdd仕様駆動開発、逐次/eval、expert_stream、CyberRescue AI（/security）、myelin/rea/pstackスキルを統合',
+        'Orange Pi 6 Plus 実機検証 ＆ 純粋Rust F16 GGUF学習器（<250MB RAM）: Python/Node/TS依存を完全排除し100%純粋Rust＋Leafcutter Cへ刷新。ARMv9.2コア固定・sdotカーネル・Vulkanオフロードで6.5 tok/sを達成し、3部分空間Gram-Schmidt F16学習（620 SFT＋140 DPO）＆Q4_K_M量子化（Ecliptic-1B/2B）を実装',
+        '強化3層RAM自動ルーター ＆ Songe型Dreaming自己学習: Strata方式--cpu-moe分割、q8_0 KVキャッシュ、Ecliptic 1B→2B投機デコード＆プロンプト探索、8K超ディスクKVに加え、Hindsight修正抽出・Quick Dream・ゲート付Deep Dream重み編集・--undoを統合',
         '厳密な品質保証: 301件の純粋Rust単体・結合テスト全件合格（失敗0件）',
       ],
       stack: [
@@ -621,7 +637,7 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         '完全ローカル実行 — テレメトリなし・プライバシー完全保護',
         'MITオープンソースライセンス',
       ],
-      githubUrl: 'https://github.com/Alartist40/cynapse.git',
+      githubUrl: 'https://github.com/Alartist40/cynapse-harness.git',
     },
   },
   leafcutterllm: {
@@ -969,8 +985,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'Sub-Millisecond BM25 Retrieval Engine: Inverted index and lexical scoring running over thousands of historical, medical, and survival source documents without network access',
         '1,105-Node Interactive 3D Knowledge Graph: Spatial rendering of cross-disciplinary concepts, historical events, and references with dynamic orbit controls',
         'Source-Verified Citation Pipeline: Built-in document integrity verification ensuring all retrieved excerpts map back to verified primary texts',
-        'Geopolitical & Overhauled Hexagon World Map: Pre-packaged Natural Earth hexagon grid (hex_layers.js) with historical empires, religions, scripture, survival, and historical plagues & epidemics layers',
-        'Role-Specialized Tiny Agents & SBC-Lite Mode: Lightweight specialized crew agents with auto-compacting history, saved notes, crew facts, document pinning, checklist mode, and Japanese trigram FTS5',
+        'Debloated Vault (-48% Compacted SQLite DB) & 11,600+ Node 3D Cortex: Sanitized and compacted SQLite storage by 48% while expanding the 3D Galaxy & GLSL Neural Cortex to 11,600+ nodes, integrating custom Ecliptic-2B/1B local LLMs',
+        'Local Learning System (WIP — SourceBook-Lite & Kids Academy): Document import, grounded study packs with [SRC] citation ledger, 2-voice offline pocket-tts podcasts, SM-2 spaced repetition, inline AI calculators, and Bento A2UI Studio',
         'Lightweight Memory Footprint: Runs comfortably within 256MB of RAM while indexing extensive multi-gigabyte text repositories',
       ],
       stack: [
@@ -997,7 +1013,7 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'Stand-alone binary with automated service management',
         'MIT Open Source License',
       ],
-      githubUrl: 'https://github.com/Alartist40/mazzaroth',
+      githubUrl: 'https://github.com/Alartist40/mazzaroth-harness.git',
     },
     jp: {
       architecture: [
@@ -1005,8 +1021,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'サブミリ秒BM25検索エンジン: ネットワーク接続なしで数千の歴史・医療・サバイバル原典ドキュメントを横断する転置インデックスとBM25語彙スコアリング',
         '1,105ノードの対話型3D知識グラフ: 分野横断の概念、歴史的出来事、相互参照を立体空間上にリアルタイムマッピング',
         '出典完全追跡パイプライン: 検索・引用されたすべての抜粋が一次資料の正確な節や章に紐づく厳格な整合性検証機構',
-        '刷新された六角形世界データマップ: Natural Earthグリッドに基づく対話型ヘックスマップ（hex_layers.js）に、歴史的帝国・宗教・聖典・サバイバル・歴史的疫病レイヤーを統合',
-        '役割特化型マイクロエージェント群 ＆ SBC-Liteモード: 自動会話圧縮、ノート保存、クルー知識共有、文書ピン留め、チェックリスト機能を備えた軽量エージェント群と日本語トライグラムFTS5を実装',
+        '大幅軽量化（SQLite DB 48%圧縮）＆ 11,600超ノード3D神経皮質: DBを48%圧縮しつつ3D銀河＆GLSL神経皮質を11,600超ノードへ拡張し、独自学習モデルEcliptic-2B/1Bを統合',
+        'ローカル学習システム（開発中・SourceBook-Lite ＆ Kids Academy）: 文書インポート、[SRC]出典台帳付き学習パック、2話者ローカルpocket-ttsポッドキャスト、SM-2間隔反復、インラインAI計算機、Bento A2UI Studioを搭載',
         '超軽量省メモリ設計: 数ギガバイト規模のテキストリポジトリをインデックス化しながら、256MB以下のRAMで安定動作',
       ],
       stack: [
@@ -1033,7 +1049,7 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         '自動サービス管理を備えたスタンドアロンバイナリ',
         'MITオープンソースライセンス',
       ],
-      githubUrl: 'https://github.com/Alartist40/mazzaroth',
+      githubUrl: 'https://github.com/Alartist40/mazzaroth-harness.git',
     },
   },
   hikarigo: {
@@ -1220,6 +1236,68 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'ホログラフィック診断書PNGワンクリック出力',
       ],
       githubUrl: 'https://github.com/Alartist40',
+    },
+  },
+  nephron: {
+    en: {
+      architecture: [
+        '3D MindCorpus Kinetic Brain & Declarative A2UI Studio (nephron-app): Interactive 1,500-star batched-mesh 3D cortical brain with cognitive lobe illumination, synaptic memory hubs, declarative A2UI dashboard renderer, HabitRPG Studio, and Ctrl+K command palette',
+        'Floating Animated Desktop Pets (nephron-pets): Independent always-on-top transparent companions (Cat, Chiba Dog, Sheep) synced to the active Cynapse/Ollama backend & model with voice lip-sync frames, staying active even when minimized',
+        'Desktop-Wide CUA Swarm & Privacy-First Screen Vision (nephron-swarm): Always-on-top click-through overlay with spring-interpolated subagent cursors, multi-step CUA workflows (flow), and Ctrl+Shift+S local Screen Vision that deletes temp captures immediately',
+        'Perplexica-Style Web Search & Native Offline Voice (nephron-bridge, nephron-voice): SearXNG/DuckDuckGo full-page web research with one-click pin to Dendrite, zero-Python whisper.cpp STT + Auto-VAD barge-in + pocket-tts multi-voice playback',
+        'Full-Stage Pure-Rust Parametric CAD (nephron-cad): Interactive 3D STL orbit viewport with SDF boolean CSG, live W/D/H + Explode sliders, webcam hand-gesture control, print estimator, and 17/17 workspace tests passing with zero clippy warnings',
+      ],
+      stack: [
+        { category: 'Workspace & GUI', items: 'Pure Rust multi-crate GUI workspace (nephron-app, bridge, voice, pets, swarm, cad) — 17/17 tests passing, 0 clippy warnings' },
+        { category: 'AI & Research', items: 'Cynapse (:38265) + Ollama (:11434) dual backends, Perplexica-style SearXNG/DuckDuckGo full-page search, Dendrite memory' },
+        { category: 'Voice & Speech', items: 'Native zero-Python whisper.cpp (ggml-tiny.en.bin), ALSA 16kHz Auto-VAD, kyutai-labs/pocket-tts multi-voice sidecar' },
+        { category: 'Agents & CAD', items: 'Click-through CUA swarm cursor overlay, animated PNG desktop pets, pure-Rust SDF CSG STL generator & webcam hand gestures' },
+      ],
+      realWorld: [
+        'Experimental Personal AI OS Case Study: Explores how a local-first AI agent can grow over time with visible memory, voice, web research, and swarm delegation on ARM64 SBCs (Orange Pi 6 Plus) and desktops',
+        'Embodied Companion UX: Combines draggable always-on-top desktop pets and kinetic 3D brain feedback to make local AI state immediately legible',
+        'Unified Local Productivity Suite: Brings web search, screen vision, parametric 3D CAD prototyping, and Pomodoro/HabitRPG workflows into one privacy-first desktop app',
+      ],
+      features: [
+        '1,500-star 3D MindCorpus Kinetic Brain + declarative A2UI dashboard renderer',
+        'Draggable always-on-top Desktop Pets (Cat, Chiba Dog, Sheep) with voice lip-sync',
+        'Desktop-wide CUA Swarm Cursors & privacy-first local Screen Vision',
+        'Perplexica-style live web search with one-click Dendrite memory pinning',
+        'Offline native whisper.cpp STT + Auto-VAD + pocket-tts voice synthesis',
+        'Pure-Rust SDF CSG parametric 3D CAD with webcam hand gestures & STL export',
+        '17/17 Rust workspace tests passing with zero clippy warnings',
+      ],
+      githubUrl: 'https://github.com/Alartist40/nephron.git',
+    },
+    jp: {
+      architecture: [
+        '3D MindCorpusブレイン ＆ 宣言的A2UI Studio（nephron-app）: 1,500個のバッチメッシュ星群による3D大脳皮質可視化、認知葉ライティング、シナプス記憶ハブ、宣言的A2UIダッシュボード描画、HabitRPG Studio、Ctrl+Kパレットを統合',
+        '常駐アニメーション・デスクトップペット（nephron-pets）: 最前面透過ウィンドウで動作するCat/Chiba Dog/Sheepコンパニオン。Cynapse/Ollamaモデル状態や音声リップシンクと連動し、最小化後も常駐稼働',
+        'デスクトップ横断CUAスウォーム ＆ ローカルScreen Vision（nephron-swarm）: バネ補間サブエージェントカーソルによるマルチステップCUA自動化と、エンコード直後に一時画像を破棄するプライバシー保護Screen Vision',
+        'Perplexica型ウェブ検索 ＆ 完全オフライン音声（nephron-bridge / voice）: SearXNG/DuckDuckGo全文記事取得＋Dendriteピン留め、Python不要のネイティブwhisper.cpp STT＋Auto-VAD＋pocket-tts音声合成',
+        '純粋RustパラメトリックCAD（nephron-cad）: SDFブーリアンCSGによる3D STL生成、W/D/H・分解スライダー、Webカメラハンドジェスチャー操作、造形見積りを備え、17/17テスト合格・Clippy警告ゼロを実証',
+      ],
+      stack: [
+        { category: 'ワークスペース', items: '純粋RustマルチクレートGUI（nephron-app / bridge / voice / pets / swarm / cad）— 17/17テスト合格・警告ゼロ' },
+        { category: 'AI ＆ 検索', items: 'Cynapse（:38265）＋Ollama（:11434）デュアル接続、Perplexica型SearXNG/DuckDuckGo全文検索、Dendrite記憶' },
+        { category: '音声パイプライン', items: 'ネイティブwhisper.cpp（ゼロPython）、ALSA 16kHz Auto-VAD、pocket-ttsマルチボイス音声合成' },
+        { category: 'スウォーム ＆ CAD', items: '透過CUAスウォームカーソル、透過デスクトップペット、純粋Rust SDF CSG 3D CAD＋ハンドジェスチャー' },
+      ],
+      realWorld: [
+        '次世代ローカルAI OS実験ケーススタディ: ARM64 SBC（Orange Pi 6 Plus）およびデスクトップ上で、記憶・音声・Web検索・スウォーム協調を備え「成長する個人AI」を検証',
+        '身体性のあるコンパニオンUX: ドラッグ可能なデスクトップペットと3Dブレイン可視化により、ローカルAIの思考・稼働状態を直感的に表現',
+        '統合ローカル制作環境: Webリサーチ、画面認識、3DパラメトリックCAD、HabitRPG・ポモドーロ管理を完全ローカル単一環境へ集約',
+      ],
+      features: [
+        '1,500星群の3D MindCorpusブレイン ＋ 宣言的A2UIダッシュボード描画',
+        '音声リップシンク連動の常駐デスクトップペット（Cat / Chiba Dog / Sheep）',
+        'デスクトップ横断CUAスウォームカーソル ＋ プライバシー保護Screen Vision',
+        'Perplexica型ライブWeb検索 ＋ Dendriteメモリへのワンクリック固定',
+        'オフラインwhisper.cpp音声認識 ＋ Auto-VAD ＋ pocket-tts音声合成',
+        '純粋Rust SDF CSGパラメトリック3D CAD（Webカメラジェスチャー＆STL出力）',
+        'Rustワークスペース17/17テスト合格・Clippy警告ゼロ',
+      ],
+      githubUrl: 'https://github.com/Alartist40/nephron.git',
     },
   },
 }
