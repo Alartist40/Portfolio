@@ -179,7 +179,7 @@ export const content = {
         },
         {
           category: 'AI Engineering & Credentials',
-          items: 'SIGNATE Cloud Level 63 (879 cleared exercises: scikit-learn, Python, AI Ethics & Law), Anthropic Claude 101, Generative AI Passport (生成AIパスポート), GBNF Grammars, LLM Quantization & Streaming Inference',
+          items: 'AWS Academy Graduate - Cloud Foundations (Jan 2026, 20h, Credly: https://www.credly.com/go/CE9wZXbk), SIGNATE Cloud Level 63 (879 cleared exercises: scikit-learn, Python, AI Ethics & Law), Anthropic Claude 101, Generative AI Passport (生成AIパスポート), GBNF Grammars, LLM Quantization & Streaming Inference',
         },
         {
           category: 'Hardware & Embedded Robotics',
@@ -438,7 +438,7 @@ export const content = {
         },
         {
           category: 'AIエンジニアリング ＆ 認定資格',
-          items: 'SIGNATE Cloud レベル63（879演習完了：scikit-learn、Python、AI倫理・法規）、Anthropic Claude 101修了、生成AIパスポート（2025年10月合格）、GBNF文法制約、LLM量子化＆ストリーミング推論',
+          items: 'AWS Academy Graduate - Cloud Foundations（2026年1月修了・20時間・Credly: https://www.credly.com/go/CE9wZXbk）、SIGNATE Cloud レベル63（879演習完了：scikit-learn、Python、AI倫理・法規）、Anthropic Claude 101修了、生成AIパスポート（2025年10月合格）、GBNF文法制約、LLM量子化＆ストリーミング推論',
         },
         {
           category: 'ハードウェア ＆ 組み込みロボティクス',

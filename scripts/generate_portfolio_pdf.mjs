@@ -473,8 +473,8 @@ function renderHtml(lang) {
             </h4>
             <p style="font-size: 7.6pt; color: #4A463F; line-height: 1.34; margin: 0;">
               ${isJp
-                ? '生成AIパスポート合格（2025年10月）、赤十字救急法短期講習修了（日本赤十字社東京都支部・2026年4月）、SIGNATE Cloud Lv.63（870問以上演習クリア）、Anthropic Claude 101修了。'
-                : 'Generative AI Passport Certified (Oct 2025), Japanese Red Cross First Aid Certified (Tokyo Branch, Apr 2026), SIGNATE Cloud Level 63 (870+ exercises completed), Anthropic Claude 101 Certified.'}
+                ? '生成AIパスポート合格（2025年10月）、AWS Academy Graduate - Cloud Foundations（2026年1月・20時間・Credly: credly.com/go/CE9wZXbk）、赤十字救急法短期講習修了（日本赤十字社東京都支部・2026年4月）、SIGNATE Cloud Lv.63（870問以上演習クリア）、Anthropic Claude 101修了。'
+                : 'Generative AI Passport Certified (Oct 2025), AWS Academy Graduate - Cloud Foundations (Jan 2026, 20 hrs, Credly: credly.com/go/CE9wZXbk), Japanese Red Cross First Aid Certified (Tokyo Branch, Apr 2026), SIGNATE Cloud Level 63 (870+ exercises completed), Anthropic Claude 101 Certified.'}
             </p>
           </div>
         </div>
