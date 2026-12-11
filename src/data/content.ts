@@ -49,8 +49,8 @@ export const content = {
           title: 'Cynapse',
           slug: 'cynapse',
           description:
-            'Massively debloated 100% Pure Rust + Leafcutter C offline AI agent harness (zero Python/Node/TS). Features a RAM-aware 3-tier engine (Strata --cpu-moe split, q8_0 KV, Ecliptic-1B->2B speculative decoding, auto-disk KV >8K), Songe-style Hindsight & Dreaming self-learning (Quick/Deep Dream + --undo), pure-Rust <250MB F16 GGUF trainer (620 SFT + 140 DPO), and Orange Pi 6 Plus verification at 6.5 tok/s.',
-          tags: ['Pure Rust', 'Self-Learning AI', 'F16 GGUF Trainer', 'Dendrite Dream', 'Orange Pi 6+'],
+            '100% Pure Rust + Leafcutter C offline AI agent harness with a unified Leafcutter 4-Tier Engine (T1 Fast, T2/T3 RAM-bounded streaming, T4 GPU Vulkan/CUDA/Metal + Blackwell), PTQ1_0 ternary kernel, Herdr multi-pane Subagent Grid, Songe Dreaming self-learning, and <250MB F16 GGUF trainer (with Attention-Only Caveman subspace; 6.5 tok/s on Orange Pi 6+).',
+          tags: ['Pure Rust', '4-Tier Engine', 'Herdr Subagents', 'F16 GGUF Trainer', 'Orange Pi 6+'],
         },
         {
           num: 'PROJECT 02',
@@ -89,8 +89,8 @@ export const content = {
           title: 'Mazzaroth',
           slug: 'mazzaroth',
           description:
-            'Debloated pure-Rust offline sovereign knowledge vault for SBCs with a -48% compacted SQLite DB (11,600+ nodes in 3D Galaxy & GLSL Neural Cortex), Ecliptic-2B/1B local LLM integration, Natural Earth hexagon world map + PMTiles, Celestial Astrometry Dome, and a new local learning system (WIP SourceBook-Lite: [SRC] citation ledger, 2-voice pocket-tts podcasts & SM-2).',
-          tags: ['Pure Rust', 'Local Learning (WIP)', '11.6K-Node Vault', 'Ecliptic LLM', 'SBC'],
+            'Redesigned Sovereign Offline Knowledge & Celestial Suite in Rust (Axum + SQLite FTS5) + TypeScript/React with 6 modular pillars (Nebula 3D Galaxy, Astrolabe PMTiles Globe & Sky Dome, Vesper 66-Book Bible/122 EGW/JYM, Spectra live SQLite SQL & Python Notebook, Solstice Habit/Academy, Nova 3D Studio), SHA-256 manifest updater, AppImage/.exe releases, and zero-Ollama llama.cpp.',
+          tags: ['Rust + React/TS', '6-Pillar Suite', 'Offline SQLite FTS5', 'PMTiles & 3D', 'AppImage/.exe'],
         },
         {
           num: 'PROJECT 07',
@@ -308,8 +308,8 @@ export const content = {
           title: 'Cynapse',
           slug: 'cynapse',
           description:
-            'Python/Node/TS依存を完全排除した100%純粋Rust＋Leafcutter C製オフラインAIエージェント基盤。RAM自動最適化3層エンジン（Strata --cpu-moe分割・q8_0 KV・Ecliptic 1B→2B投機デコード・8K超ディスクKV）、Songe型Hindsight＆Dreaming自己学習（Quick/Deep Dream＋--undo）、250MB未満で動作する純粋Rust F16 GGUF学習器（620 SFT＋140 DPO）、Orange Pi 6 Plus実機6.5 tok/sを実現。',
-          tags: ['純粋Rust', '自己学習AI', 'F16 GGUF学習器', 'Dendrite Dream', 'Orange Pi 6+'],
+            '100%純粋Rust＋Leafcutter C製オフラインAIエージェント基盤。統合4層Leafcutterエンジン（T1高速推論・T2/T3省メモリ連続ストリーミング・T4 GPU Vulkan/CUDA/Metal）、PTQ1_0三値カーネル、Herdr型マルチペインSubagentグリッド、Songe型Dream自己学習、250MB未満F16 GGUF学習器（Caveman省トークン部分空間・OPi 6+で6.5 tok/s）を搭載。',
+          tags: ['純粋Rust', '4層エンジン', 'Herdrスウォーム', 'F16 GGUF学習器', 'Orange Pi 6+'],
         },
         {
           num: 'プロジェクト 02',
@@ -348,8 +348,8 @@ export const content = {
           title: 'Mazzaroth',
           slug: 'mazzaroth',
           description:
-            '軽量化＆SQLite DB 48%圧縮を達成したSBC向け純粋Rust完全オフライン知識金庫（11,600超ノードの3D銀河＆GLSL神経皮質）。Ecliptic-2B/1BローカルLLM統合、Natural Earth六角形世界マップ＋PMTiles、リアルタイム天体ドームに加え、開発中のローカル学習システム（SourceBook-Lite：[SRC]出典台帳・2話者pocket-ttsポッドキャスト・SM-2）を搭載。',
-          tags: ['純粋Rust', 'ローカル学習(開発中)', '11.6Kノード金庫', 'Ecliptic LLM', 'SBC'],
+            'Rust（Axum＋SQLite FTS5）とTypeScript/Reactで全面刷新された6本柱の主権オフライン知識＆天体スイート。Nebula（3D銀河）、Astrolabe（PMTiles地球儀＆天体ドーム）、Vesper（聖書66巻＋EGW122冊＋JYM）、Spectra（ライブSQL＆Pythonノートブック）、Solstice（習慣＆学習）、Nova（3D制作）を統合し、SHA-256検証付き自動更新・AppImage/.exe配布・内蔵llama.cppを実現。',
+          tags: ['Rust + React/TS', '6本柱スイート', 'オフラインSQLite', 'PMTiles＆3D', 'AppImage/.exe'],
         },
         {
           num: 'プロジェクト 07',
@@ -552,8 +552,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'GBNF Grammar Engine & Autonomous Tooling: Strict grammar-constrained JSON output parsing for deterministic tool calling and multi-step autonomous agent loops',
         'Persona & SOUL Configuration Engine: Dynamic personality injection supporting IDENTITY, SOUL.md, and custom persona prompts for bespoke interaction styles',
         'Self-Healing Doctor Subsystem: Built-in hardware diagnostics (cynapse doctor --fix) verifying SIMD availability, database integrity, and storage health across 13 core subsystems',
-        'Orange Pi 6 Plus & Pure-Rust F16 GGUF Trainer (<250 MB RAM): Purged Python/Node/TS bloat into 100% Pure Rust + Leafcutter C; verified on ARMv9.2 big.LITTLE (6.5 tok/s via Cortex-A720 pinning, multi-row sdot kernels, Vulkan /dev/dri offload) with 3-subspace Gram-Schmidt F16 training (620 SFT + 140 DPO) and native Q4_K_M quantization (Ecliptic-1B/2B)',
-        'Enhanced 3-Tier RAM-Aware Engine & Songe Dreaming: Strata-style --cpu-moe GPU/CPU split, q8_0 KV cache, Ecliptic-1B->2B speculative draft & ngram-simple prompt lookup, auto-disk KV (>8K), plus pure-Rust Hindsight correction extractor (#hindsight with secret redaction), Quick Dream persona rules, gated Deep Dream F16 surgery, and --undo',
+        'Unified Leafcutter 4-Tier Engine & PTQ1_0 Ternary Kernel: T1 Fast (sovereign llama-server, q8_0 KV, --cpu-moe, ngram-simple drafting), T2/T3 pure-Rust GGUF/Safetensors streaming, and T4 GPU (Vulkan/CUDA/Metal + Blackwell .basalt routing) with auto ModelProfile dispatch',
+        'Herdr Subagent Grid & Attention-Only F16 Trainer (<250 MB RAM): Multi-pane Subagent Grid (Ctrl+A / /agents), Read-Before-Edit + /plan -> /implement tiny-model coding harness, Songe Hindsight/Dreaming (--undo), and Attention-Only ConciseReasoning (Caveman) + 620 SFT/140 DPO F16 GGUF trainer (6.5 tok/s on OPi 6+)',
         'Comprehensive Test Suite: 301 verified pure-Rust unit and integration tests passing with 0 failures',
       ],
       stack: [
@@ -600,8 +600,8 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'GBNF文法制約エンジン ＆ 自律型ツール実行: 厳密なGBNF文法パーサーによりJSONを確定的に解析し、多段階の自律ツール呼び出しループを実行',
         'ペルソナ ＆ SOUL設定エンジン: IDENTITY、SOUL.md、カスタムペルソナファイルを動的に注入し、ユーザーの好みに合わせた対話スタイルを実現',
         '自己修復型Doctorサブシステム: ハードウェア診断（cynapse doctor --fix）によりSIMD命令、DB整合性、ストレージヘルスを13のサブシステムにわたって自動検証・修復',
-        'Orange Pi 6 Plus 実機検証 ＆ 純粋Rust F16 GGUF学習器（<250MB RAM）: Python/Node/TS依存を完全排除し100%純粋Rust＋Leafcutter Cへ刷新。ARMv9.2コア固定・sdotカーネル・Vulkanオフロードで6.5 tok/sを達成し、3部分空間Gram-Schmidt F16学習（620 SFT＋140 DPO）＆Q4_K_M量子化（Ecliptic-1B/2B）を実装',
-        '強化3層RAM自動ルーター ＆ Songe型Dreaming自己学習: Strata方式--cpu-moe分割、q8_0 KVキャッシュ、Ecliptic 1B→2B投機デコード＆プロンプト探索、8K超ディスクKVに加え、Hindsight修正抽出・Quick Dream・ゲート付Deep Dream重み編集・--undoを統合',
+        '統合Leafcutter 4層エンジン ＆ PTQ1_0三値カーネル: T1高速推論（内蔵llama-server、q8_0 KV、--cpu-moe、ngram投機）、T2/T3純粋Rust GGUF/Safetensorsストリーミング、T4 GPU（Vulkan/CUDA/Metal＋Blackwell .basaltルーティング）と自動ModelProfile切替を統合',
+        'Herdr型Subagentグリッド ＆ Attention特化F16学習器（<250MB RAM）: マルチペインSubagentグリッド（Ctrl+A / /agents）、Read-Before-Edit＋/plan→/implementハーネス、Songe型Dream自己学習（--undo）、Attention-Only Caveman省トークン部分空間（OPi 6+で6.5 tok/s）を実装',
         '厳密な品質保証: 301件の純粋Rust単体・結合テスト全件合格（失敗0件）',
       ],
       stack: [
@@ -985,8 +985,9 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'Sub-Millisecond BM25 Retrieval Engine: Inverted index and lexical scoring running over thousands of historical, medical, and survival source documents without network access',
         '1,105-Node Interactive 3D Knowledge Graph: Spatial rendering of cross-disciplinary concepts, historical events, and references with dynamic orbit controls',
         'Source-Verified Citation Pipeline: Built-in document integrity verification ensuring all retrieved excerpts map back to verified primary texts',
-        'Debloated Vault (-48% Compacted SQLite DB) & 11,600+ Node 3D Cortex: Sanitized and compacted SQLite storage by 48% while expanding the 3D Galaxy & GLSL Neural Cortex to 11,600+ nodes, integrating custom Ecliptic-2B/1B local LLMs',
-        'Local Learning System (WIP — SourceBook-Lite & Kids Academy): Document import, grounded study packs with [SRC] citation ledger, 2-voice offline pocket-tts podcasts, SM-2 spaced repetition, inline AI calculators, and Bento A2UI Studio',
+        '6-Pillar Modular Workspace Suite (Nebula, Astrolabe, Vesper, Spectra, Solstice, Nova): Re-architected in Rust (Axum + SQLite FTS5) + TypeScript/React with 4 universal themes (Cream/Night/Terracotta/Amethyst), calibrated drafting rulers, EN/JP i18n, Cmd+K global search, and procedural WebAudio SFX',
+        'Spectra Live SQLite/Python Notebook & 19 Immersion Features: Read-only live SQLite SQL + Python reactive workstation with ELI10 chart narrator, Star-Hopping laser guide, Eclipse/Moon lab, 3D Sanctuary walkthrough, Knot-Tying animator, Memory Echo, Mastery Seal Book, and Nova 3D .OBJ/.PNG studio',
+        'Cross-Platform Releases, SHA-256 Updater & Zero-Ollama llama.cpp: GitHub Actions AppImage (x86_64/aarch64) & Windows .exe builds, ArtCraft-style SHA-256 manifest.json updater, and auto-launched local llama-server (:8081)',
         'Lightweight Memory Footprint: Runs comfortably within 256MB of RAM while indexing extensive multi-gigabyte text repositories',
       ],
       stack: [
@@ -1021,8 +1022,9 @@ export const projectDetails: Record<string, Record<Language, ProjectDetail>> = {
         'サブミリ秒BM25検索エンジン: ネットワーク接続なしで数千の歴史・医療・サバイバル原典ドキュメントを横断する転置インデックスとBM25語彙スコアリング',
         '1,105ノードの対話型3D知識グラフ: 分野横断の概念、歴史的出来事、相互参照を立体空間上にリアルタイムマッピング',
         '出典完全追跡パイプライン: 検索・引用されたすべての抜粋が一次資料の正確な節や章に紐づく厳格な整合性検証機構',
-        '大幅軽量化（SQLite DB 48%圧縮）＆ 11,600超ノード3D神経皮質: DBを48%圧縮しつつ3D銀河＆GLSL神経皮質を11,600超ノードへ拡張し、独自学習モデルEcliptic-2B/1Bを統合',
-        'ローカル学習システム（開発中・SourceBook-Lite ＆ Kids Academy）: 文書インポート、[SRC]出典台帳付き学習パック、2話者ローカルpocket-ttsポッドキャスト、SM-2間隔反復、インラインAI計算機、Bento A2UI Studioを搭載',
+        '6本柱モジュラーワークスペース（Nebula / Astrolabe / Vesper / Spectra / Solstice / Nova）: Rust（Axum＋SQLite FTS5）＋TypeScript/Reactで全面刷新。4種共通テーマ（Cream/Night/Terracotta/Amethyst）、製図ルーラー、日英i18n、⌘K横断検索、プロシージャルWebAudio効果音を統合',
+        'SpectraライブSQL/Pythonノート ＆ 19種の没入学習機能: 読み取り専用SQLite SQL＆Pythonリアクティブノート（ELI10解説）、Star-Hopping誘導、日食・月食ラボ、3D聖所ウォークスルー、ロープ結びアニメーター、Memory Echo、習得スタンプ帳、Nova 3D .OBJ/.PNG出力を搭載',
+        'クロスプラットフォーム配布・SHA-256自動更新・内蔵llama.cpp: Linux x86_64/aarch64 AppImage＆Windows .exe自動ビルド、manifest.jsonによるSHA-256検証付き更新、ローカルllama-server（:8081）自動起動を実現',
         '超軽量省メモリ設計: 数ギガバイト規模のテキストリポジトリをインデックス化しながら、256MB以下のRAMで安定動作',
       ],
       stack: [
